@@ -6,6 +6,7 @@
     "description": "一款数据多功能表盘，拥有3种样式，3种配色和4种刻度样式",
     "preview": [
       "media/容器 98.png",
+      "media/容器 116.png",
       "media/容器 99.png",
       "media/容器 100.png"
     ],
@@ -27,9 +28,15 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "downloads/resource.bin",
-      "versionCode": 65536
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增夜间模式，新增指南针指针"
+        }
+      ]
     }
   },
   "ext": {
