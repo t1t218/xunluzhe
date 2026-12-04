@@ -5,13 +5,13 @@
     "name": "寻路者",
     "description": "一款数据多功能表盘，拥有3种样式，3种配色和4种刻度样式",
     "preview": [
-      "media/容器 98.png",
       "media/容器 116.png",
+      "media/容器 98.png",
       "media/容器 99.png",
       "media/容器 100.png"
     ],
     "icon": "media/分组 40.png",
-    "cover": "media/容器 98.png",
+    "cover": "media/容器 117.png",
     "author": [
       {
         "name": "lite",
@@ -28,10 +28,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/resource.bin",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "优化指南针指针和白底样式刻度阴影"
+        },
         {
           "version": "1.1.0",
           "content": "新增夜间模式，新增指南针指针"
